@@ -1,0 +1,21 @@
+Você está desenvolvendo um sistema de cadastro de produto para uma aplicação web. Sua tarefa é criar uma funcionalidade que permita ao usuário preencher um formulário HTML e, ao enviar os dados, eles sejam salvos corretamente em um banco de dados.
+Requisitos
+Implemente as seguintes etapas:
+1. Modelo com SQLAlchemy 
+Crie um modelo Telefone com os seguintes campos:
+* id (chave primaria, inteiro, autoincremento)
+* descriçao (string, obrigatorio)
+* preço (real, obrigatorio)
+2. Formulario HTML
+Crie uma pagina HTML com um formulario contendo os seguintes campos:
+* Descriçao (input de texto)
+* Preço (input de numero)
+* Botao de "Cadastrar"
+3. Rota de Inserçao (Flask)
+Crie rota em Flask que:
+* Mostre o formulario HTML
+* Receba os dados do formulario via POST
+* Redirecione o usuario para uma pagina que mostre uma mensagem de sucesso
+4. Banco de Dados
+* Utilize um banco de dados MySQL com SQLAlchemy para abstração ORM.
+*Crie a conexão e insira os dados no banco de dados usando SQLAlchemy.
